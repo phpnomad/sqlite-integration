@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "9dec55f6b83f56708ba49dcda4cca9eb",
+    "content-hash": "1cd87dd6274595a68bc6190e58aa59bf",
     "packages": [
         {
             "name": "phpnomad/auth",
@@ -184,16 +184,16 @@
         },
         {
             "name": "phpnomad/di",
-            "version": "2.0.0",
+            "version": "2.1.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/phpnomad/di.git",
-                "reference": "71cf432571f405e96c30dab4cfbccc22462bcc67"
+                "reference": "d4733ca84c201aa68da23cccc87c348193075103"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/phpnomad/di/zipball/71cf432571f405e96c30dab4cfbccc22462bcc67",
-                "reference": "71cf432571f405e96c30dab4cfbccc22462bcc67",
+                "url": "https://api.github.com/repos/phpnomad/di/zipball/d4733ca84c201aa68da23cccc87c348193075103",
+                "reference": "d4733ca84c201aa68da23cccc87c348193075103",
                 "shasum": ""
             },
             "require-dev": {
@@ -218,9 +218,9 @@
             "homepage": "https://github.com/phpnomad/core",
             "support": {
                 "issues": "https://github.com/phpnomad/di/issues",
-                "source": "https://github.com/phpnomad/di/tree/2.0.0"
+                "source": "https://github.com/phpnomad/di/tree/2.1.0"
             },
-            "time": "2026-03-31T15:22:46+00:00"
+            "time": "2026-12-16T01:44:05+00:00"
         },
         {
             "name": "phpnomad/enum-polyfill",
@@ -481,16 +481,16 @@
         },
         {
             "name": "phpnomad/logger",
-            "version": "1.2.0",
+            "version": "1.2.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/phpnomad/logger.git",
-                "reference": "5f228e66d663dbb43fa2f77fffded63c85ee7faf"
+                "reference": "82d294bf7720832edbff8714ccf21c468ee09be8"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/phpnomad/logger/zipball/5f228e66d663dbb43fa2f77fffded63c85ee7faf",
-                "reference": "5f228e66d663dbb43fa2f77fffded63c85ee7faf",
+                "url": "https://api.github.com/repos/phpnomad/logger/zipball/82d294bf7720832edbff8714ccf21c468ee09be8",
+                "reference": "82d294bf7720832edbff8714ccf21c468ee09be8",
                 "shasum": ""
             },
             "require-dev": {
@@ -518,9 +518,9 @@
             "homepage": "https://github.com/phpnomad/core",
             "support": {
                 "issues": "https://github.com/phpnomad/logger/issues",
-                "source": "https://github.com/phpnomad/logger/tree/1.2.0"
+                "source": "https://github.com/phpnomad/logger/tree/1.2.1"
             },
-            "time": "2026-03-31T15:22:52+00:00"
+            "time": "2026-06-12T10:57:22+00:00"
         },
         {
             "name": "phpnomad/mutator",
@@ -1627,24 +1627,24 @@
         },
         {
             "name": "phpnomad/di-container",
-            "version": "1.0.0",
+            "version": "1.2.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/phpnomad/di-container.git",
-                "reference": "eda885dc0c8bd32f36ebfa39af4f3f79a56c6ce2"
+                "reference": "21cfae53aadaf036cf51fae1a9852b530b473d47"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/phpnomad/di-container/zipball/eda885dc0c8bd32f36ebfa39af4f3f79a56c6ce2",
-                "reference": "eda885dc0c8bd32f36ebfa39af4f3f79a56c6ce2",
+                "url": "https://api.github.com/repos/phpnomad/di-container/zipball/21cfae53aadaf036cf51fae1a9852b530b473d47",
+                "reference": "21cfae53aadaf036cf51fae1a9852b530b473d47",
                 "shasum": ""
             },
             "require": {
-                "phpnomad/di": "^2.0",
+                "phpnomad/di": "^2.1",
                 "phpnomad/utils": "^1.0"
             },
             "require-dev": {
-                "phpnomad/tests": "^0.1.0"
+                "phpnomad/tests": "^0.1.0 || ^0.3.0"
             },
             "type": "library",
             "autoload": {
@@ -1665,9 +1665,9 @@
             "description": "Lightweight dependency injection container for PHPNomad",
             "support": {
                 "issues": "https://github.com/phpnomad/di-container/issues",
-                "source": "https://github.com/phpnomad/di-container/tree/1.0.0"
+                "source": "https://github.com/phpnomad/di-container/tree/1.2.0"
             },
-            "time": "2026-03-31T12:36:48+00:00"
+            "time": "2026-12-16T01:45:20+00:00"
         },
         {
             "name": "phpnomad/tests",
