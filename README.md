@@ -81,6 +81,22 @@ composer install
 
 The test suite covers placeholder semantics, query construction, clause composition, table lifecycle, schema migration, value safety against SQL injection, type translation, and full-stack scenarios.
 
+## Long-running runtimes
+
+In a long-running runtime, such as FrankenPHP worker mode, one PHP process serves many requests and holds one `Connection` for its whole life.
+
+`Connection` implements `PHPNomad\Di\Interfaces\CanReset` (from `phpnomad/di` 2.1). When the container resets its objects between requests, `reset()` does the following:
+
+- It runs `SELECT 1`. A healthy connection stays open and no reconnect happens.
+- If a transaction is still open, it rolls the transaction back.
+- If the connection no longer answers, it opens a new one from the same DSN.
+
+Pass a `LoggerStrategy` as the second constructor argument to get a warning when `reset()` rolls back a transaction or reopens the connection. The factory that `Initializer` registers does not pass one. To get warnings, bind your own factory for `Connection`.
+
+A reopened in-memory database comes back empty, so use a file DSN for any data you need to keep. SQLite has no server to drop a connection, so a reopen is rare. It covers a deleted or replaced database file.
+
+Nothing changes in runtimes that start each request in a fresh process, because they never call `reset()`.
+
 ## Documentation
 
 The `phpnomad/db` documentation at [phpnomad.com](https://phpnomad.com) covers table schemas, handlers, and how the query building pipeline fits together.
